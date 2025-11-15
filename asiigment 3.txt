@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists Assignment</title>
+</head>
+<body>
+
+    <!-- 1. Favorite Foods List -->
+    <h2>1. Favorite Foods</h2>
+    <ul>
+        <li>Biryani</li>
+        <li>Pizza</li>
+        <li>Burgers</li>
+        <li>French Fries</li>
+        <li>Ice Cream</li>
+    </ul>
+
+    <!-- 2. Daily Routine -->
+    <h2>2. Daily Routine</h2>
+    <ol>
+        <li>Wake up at 7:00 AM</li>
+        <li>Brush teeth and freshen up</li>
+        <li>Have breakfast</li>
+        <li>Attend school/college</li>
+        <li>Do homework and study</li>
+        <li>Play games or relax</li>
+        <li>Go to sleep</li>
+    </ol>
+
+    <!-- 3. Glossary Example -->
+    <h2>3. Glossary Example</h2>
+    <dl>
+        <dt><b>Biology / Computer Science</b></dt>
+        <dd>Biology is the study of living organisms, including plants and animals.</dd>
+        <dd>Computer Science is the study of computers, programming, and technology.</dd>
+
+        <dt><b>Chemistry</b></dt>
+        <dd>Chemistry is the study of matter and its properties.</dd>
+        <dd>It focuses on how substances combine, react, and change.</dd>
+
+        <dt><b>Physics</b></dt>
+        <dd>Physics is the study of matter, motion, and energy.</dd>
+        <dd>It explains natural laws such as gravity and force.</dd>
+    </dl>
+
+    <!-- 4. Nested List Fun -->
+    <h2>4. Nested List Fun</h2>
+    <ul>
+        <li>Subjects
+            <ul>
+                <li>Science
+                    <ul>
+                        <li>Physics
+                            <ul>
+                                <li>Laws of motion</li>
+                                <li>Energy</li>
+                            </ul>
+                        </li>
+                        <li>Chemistry
+                            <ul>
+                                <li>Elements</li>
+                                <li>Reactions</li>
+                            </ul>
+                        </li>
+                        <li>Biology
+                            <ul>
+                                <li>Cells</li>
+                                <li>Human body</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>Computer
+                    <ul>
+                        <li>HTML → Structure of webpages</li>
+                        <li>CSS → Styling webpages</li>
+                        <li>JavaScript → Adding interactivity</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+</body>
+</html>
